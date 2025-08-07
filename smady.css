@@ -1,0 +1,30 @@
+.w{
+    background-color:blanchedalmond;
+    text-align: center;
+}
+.h{
+    color: white;
+    background-color: red;
+    height: 50px;
+    text-align: center;
+}
+.b{
+    text-align: center;
+}
+
+.n{
+    text-align: center;
+}
+.a{
+    border-collapse: collapse;
+    width: 80%;
+    border: solid black;
+}
+.bg{
+    border: 5px solid red;
+    border-top: none;
+    margin: 50px;
+    padding: 20px;
+}
+
+
